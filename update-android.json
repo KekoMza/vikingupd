@@ -1,19 +1,20 @@
 {
   "schema": 1,
   "data": {
-    "version": 5,
-    "manifest": "https://raw.githubusercontent.com/KekoMza/vikingupd/main/data/manifest-v5.txt.gz",
-    "manifestSha256": "43fb4c7dbcbf6147e84c578f41f49157bda0fea7f254ad93002b2dd07b242a73",
+    "version": 6,
+    "manifest": "https://raw.githubusercontent.com/KekoMza/vikingupd/main/data/manifest-v6.txt.gz",
+    "manifestSha256": "a34530659dbfa47e7abe75a2522269154673fac53fffce5118940ea3b618fdff",
     "delta": {
-      "url": "https://github.com/KekoMza/vikingupd/releases/download/data-v5/data-delta-4-5.zip",
-      "size": 55525735,
-      "sha256": "595f34db1a189b7a1cc548dbd08a8c33ffc4d45d68f49c78000d17385045c25d",
-      "from": null
+      "url": "https://github.com/KekoMza/vikingupd/releases/download/data-v6/data-delta-5-6.zip",
+      "size": 11390,
+      "sha256": "edc3cfad3bd8fa370d5433f1dbec0d806679954930e4e3fa9e79e65ab5c19ed8",
+      "from": 5
     },
-    "full": {
+    "base": {
       "url": "https://github.com/KekoMza/vikingupd/releases/download/data-base/data-base-5.zip",
       "size": 59395779,
-      "sha256": "e4cf1de9b4a45800a1a5650bc3d861ff35d4a9b54d3415b2b718c32e8830ef36"
+      "sha256": "e4cf1de9b4a45800a1a5650bc3d861ff35d4a9b54d3415b2b718c32e8830ef36",
+      "version": 5
     }
   },
   "apk": {
