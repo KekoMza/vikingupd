@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "data": {
-    "version": 6,
-    "manifest": "https://raw.githubusercontent.com/KekoMza/vikingupd/main/data/manifest-v6.txt.gz",
-    "manifestSha256": "a34530659dbfa47e7abe75a2522269154673fac53fffce5118940ea3b618fdff",
+    "version": 7,
+    "manifest": "https://raw.githubusercontent.com/KekoMza/vikingupd/main/data/manifest-v7.txt.gz",
+    "manifestSha256": "d371a72f901eea718df9defd9aa1fdc106231d697ff13313a7ea59335be174c5",
     "delta": {
-      "url": "https://github.com/KekoMza/vikingupd/releases/download/data-v6/data-delta-5-6.zip",
-      "size": 11390,
-      "sha256": "edc3cfad3bd8fa370d5433f1dbec0d806679954930e4e3fa9e79e65ab5c19ed8",
-      "from": 5
+      "url": "https://github.com/KekoMza/vikingupd/releases/download/data-v7/data-delta-6-7.zip",
+      "size": 769050,
+      "sha256": "5e12b2ffc278c88924902295fb0ba3ae2e4d468225a8fb04a762a185273990d6",
+      "from": 6
     },
     "base": {
       "url": "https://github.com/KekoMza/vikingupd/releases/download/data-base/data-base-5.zip",
